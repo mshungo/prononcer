@@ -1,0 +1,7 @@
+# モデルや音声を改行の変換で壊さないため
+* text=auto eol=lf
+*.part[0-9][0-9] binary
+*.mp3 binary
+*.wasm binary
+*.task binary
+vendor/** -text

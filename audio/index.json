@@ -1,0 +1,1067 @@
+{
+"avant-01": {
+"fr": "lit",
+"ipa": "li",
+"voix": "siwis"
+},
+"avant-02": {
+"fr": "été",
+"ipa": "ete",
+"voix": "siwis"
+},
+"avant-03": {
+"fr": "café",
+"ipa": "kafe",
+"voix": "siwis"
+},
+"avant-04": {
+"fr": "mère",
+"ipa": "mɛʁ",
+"voix": "siwis"
+},
+"avant-05": {
+"fr": "sept",
+"ipa": "sɛt",
+"voix": "siwis"
+},
+"avant-06": {
+"fr": "belle",
+"ipa": "bɛl",
+"voix": "siwis"
+},
+"avant-07": {
+"fr": "midi",
+"ipa": "midi",
+"voix": "siwis"
+},
+"avant-08": {
+"fr": "thé, taie",
+"ipa": "te tɛ",
+"voix": "siwis"
+},
+"avant-09": {
+"fr": "les, lait",
+"ipa": "le lɛ",
+"voix": "siwis"
+},
+"avant-10": {
+"fr": "Il a mis la clé ici.",
+"ipa": "il a mi la kle isi",
+"voix": "siwis"
+},
+"avant-11": {
+"fr": "Elle aime la mer.",
+"ipa": "ɛl ɛm la mɛʁ",
+"voix": "siwis"
+},
+"avant-12": {
+"fr": "Ma mère a pris le café à midi.",
+"ipa": "ma mɛʁ a pʁi lə kafe a midi",
+"voix": "siwis"
+},
+"arriere-01": {
+"fr": "vous",
+"ipa": "vu",
+"voix": "siwis"
+},
+"arriere-02": {
+"fr": "tout",
+"ipa": "tu",
+"voix": "siwis"
+},
+"arriere-03": {
+"fr": "rouge",
+"ipa": "ʁuʒ",
+"voix": "siwis"
+},
+"arriere-04": {
+"fr": "beau",
+"ipa": "bo",
+"voix": "siwis"
+},
+"arriere-05": {
+"fr": "chaud",
+"ipa": "ʃo",
+"voix": "siwis"
+},
+"arriere-06": {
+"fr": "porte",
+"ipa": "pɔʁt",
+"voix": "siwis"
+},
+"arriere-07": {
+"fr": "homme",
+"ipa": "ɔm",
+"voix": "siwis"
+},
+"arriere-08": {
+"fr": "bonne",
+"ipa": "bɔn",
+"voix": "siwis"
+},
+"arriere-09": {
+"fr": "côte, cote",
+"ipa": "kot kɔt",
+"voix": "siwis"
+},
+"arriere-10": {
+"fr": "pôle, Paul",
+"ipa": "pol pɔl",
+"voix": "siwis"
+},
+"arriere-11": {
+"fr": "Vous trouvez tout sous la roue.",
+"ipa": "vu tʁuve tu su la ʁu",
+"voix": "siwis"
+},
+"arriere-12": {
+"fr": "Le beau château est au bord de l’eau.",
+"ipa": "lə bo ʃato ɛt o bɔʁ də lo",
+"voix": "siwis"
+},
+"arriere-13": {
+"fr": "Paul donne une pomme à Laure.",
+"ipa": "pɔl dɔn yn pɔm a lɔʁ",
+"voix": "siwis"
+},
+"y-01": {
+"fr": "tu",
+"ipa": "ty",
+"voix": "siwis"
+},
+"y-02": {
+"fr": "lune",
+"ipa": "lyn",
+"voix": "siwis"
+},
+"y-03": {
+"fr": "la rue",
+"ipa": "la ʁy",
+"voix": "siwis"
+},
+"y-04": {
+"fr": "sur",
+"ipa": "syʁ",
+"voix": "siwis"
+},
+"y-05": {
+"fr": "salut",
+"ipa": "saly",
+"voix": "siwis"
+},
+"y-06": {
+"fr": "musique",
+"ipa": "myzik",
+"voix": "siwis"
+},
+"y-07": {
+"fr": "bureau",
+"ipa": "byʁo",
+"voix": "siwis"
+},
+"y-08": {
+"fr": "tu, tout",
+"ipa": "ty tu",
+"voix": "siwis"
+},
+"y-09": {
+"fr": "rue, roue",
+"ipa": "ʁy ʁu",
+"voix": "siwis"
+},
+"y-10": {
+"fr": "dessus, dessous",
+"ipa": "dəsy dəsu",
+"voix": "siwis"
+},
+"y-11": {
+"fr": "vue, vie",
+"ipa": "vy vi",
+"voix": "siwis"
+},
+"y-12": {
+"fr": "pur, pour",
+"ipa": "pyʁ puʁ",
+"voix": "siwis"
+},
+"y-13": {
+"fr": "Tu as vu la lune ?",
+"ipa": "ty a vy la lyn",
+"voix": "siwis"
+},
+"y-14": {
+"fr": "Lucie a perdu une plume dans la rue.",
+"ipa": "lysi a pɛʁdy yn plym dɑ̃ la ʁy",
+"voix": "siwis"
+},
+"y-15": {
+"fr": "Tu es sûr que tout est sous le bureau ?",
+"ipa": "ty ɛ syʁ kə tut ɛ su lə byʁo",
+"voix": "siwis"
+},
+"eu-01": {
+"fr": "deux",
+"ipa": "dø",
+"voix": "siwis"
+},
+"eu-02": {
+"fr": "le feu",
+"ipa": "lə fø",
+"voix": "siwis"
+},
+"eu-03": {
+"fr": "bleu",
+"ipa": "blø",
+"voix": "siwis"
+},
+"eu-04": {
+"fr": "peu",
+"ipa": "pø",
+"voix": "siwis"
+},
+"eu-05": {
+"fr": "peur",
+"ipa": "pœʁ",
+"voix": "siwis"
+},
+"eu-06": {
+"fr": "sœur",
+"ipa": "sœʁ",
+"voix": "siwis"
+},
+"eu-07": {
+"fr": "heure",
+"ipa": "œʁ",
+"voix": "siwis"
+},
+"eu-08": {
+"fr": "neuf",
+"ipa": "nœf",
+"voix": "siwis"
+},
+"eu-09": {
+"fr": "seul",
+"ipa": "sœl",
+"voix": "siwis"
+},
+"eu-10": {
+"fr": "petit",
+"ipa": "pəti",
+"voix": "siwis"
+},
+"eu-11": {
+"fr": "peu, peur",
+"ipa": "pø pœʁ",
+"voix": "siwis"
+},
+"eu-12": {
+"fr": "deux, doux",
+"ipa": "dø du",
+"voix": "siwis"
+},
+"eu-13": {
+"fr": "le feu, le fou",
+"ipa": "lə fø lə fu",
+"voix": "siwis"
+},
+"eu-14": {
+"fr": "peur, père",
+"ipa": "pœʁ pɛʁ",
+"voix": "siwis"
+},
+"eu-15": {
+"fr": "Ma sœur a peur du feu.",
+"ipa": "ma sœʁ a pœʁ dy fø",
+"voix": "siwis"
+},
+"eu-16": {
+"fr": "Il pleut un peu à deux heures.",
+"ipa": "il plø œ̃ pø a døz œʁ",
+"voix": "siwis"
+},
+"eu-17": {
+"fr": "Le seul chanteur a peur des yeux bleus.",
+"ipa": "lə sœl ʃɑ̃tœʁ a pœʁ dez jø blø",
+"voix": "siwis"
+},
+"an-on-01": {
+"fr": "temps",
+"ipa": "tɑ̃",
+"voix": "siwis"
+},
+"an-on-02": {
+"fr": "enfant",
+"ipa": "ɑ̃fɑ̃",
+"voix": "siwis"
+},
+"an-on-03": {
+"fr": "France",
+"ipa": "fʁɑ̃s",
+"voix": "siwis"
+},
+"an-on-04": {
+"fr": "bon",
+"ipa": "bɔ̃",
+"voix": "siwis"
+},
+"an-on-05": {
+"fr": "maison",
+"ipa": "mɛzɔ̃",
+"voix": "siwis"
+},
+"an-on-06": {
+"fr": "bonjour",
+"ipa": "bɔ̃ʒuʁ",
+"voix": "siwis"
+},
+"an-on-07": {
+"fr": "blanc, blond",
+"ipa": "blɑ̃ blɔ̃",
+"voix": "siwis"
+},
+"an-on-08": {
+"fr": "temps, ton",
+"ipa": "tɑ̃ tɔ̃",
+"voix": "siwis"
+},
+"an-on-09": {
+"fr": "lent, long",
+"ipa": "lɑ̃ lɔ̃",
+"voix": "siwis"
+},
+"an-on-10": {
+"fr": "vent, vont",
+"ipa": "vɑ̃ vɔ̃",
+"voix": "siwis"
+},
+"an-on-11": {
+"fr": "Mon enfant chante une chanson.",
+"ipa": "mɔ̃n ɑ̃fɑ̃ ʃɑ̃t yn ʃɑ̃sɔ̃",
+"voix": "siwis"
+},
+"an-on-12": {
+"fr": "Mon oncle a un grand pantalon blanc.",
+"ipa": "mɔ̃n ɔ̃kl a œ̃ ɡʁɑ̃ pɑ̃talɔ̃ blɑ̃",
+"voix": "siwis"
+},
+"an-on-13": {
+"fr": "Nous allons en France en avion.",
+"ipa": "nuz alɔ̃ ɑ̃ fʁɑ̃s ɑ̃n avjɔ̃",
+"voix": "siwis"
+},
+"in-01": {
+"fr": "vin",
+"ipa": "vɛ̃",
+"voix": "siwis"
+},
+"in-02": {
+"fr": "le pain",
+"ipa": "lə pɛ̃",
+"voix": "siwis"
+},
+"in-03": {
+"fr": "matin",
+"ipa": "matɛ̃",
+"voix": "siwis"
+},
+"in-04": {
+"fr": "cinq",
+"ipa": "sɛ̃k",
+"voix": "siwis"
+},
+"in-05": {
+"fr": "simple",
+"ipa": "sɛ̃pl",
+"voix": "siwis"
+},
+"in-06": {
+"fr": "bien",
+"ipa": "bjɛ̃",
+"voix": "siwis"
+},
+"in-07": {
+"fr": "lundi",
+"ipa": "lœ̃di",
+"voix": "siwis"
+},
+"in-08": {
+"fr": "vin, vent",
+"ipa": "vɛ̃ vɑ̃",
+"voix": "siwis"
+},
+"in-09": {
+"fr": "pain, pont",
+"ipa": "pɛ̃ pɔ̃",
+"voix": "siwis"
+},
+"in-10": {
+"fr": "teint, temps, ton",
+"ipa": "tɛ̃ tɑ̃ tɔ̃",
+"voix": "siwis"
+},
+"in-11": {
+"fr": "Un bon vin blanc.",
+"ipa": "œ̃ bɔ̃ vɛ̃ blɑ̃",
+"voix": "siwis"
+},
+"in-12": {
+"fr": "Le matin, je mange du pain.",
+"ipa": "lə matɛ̃ ʒə mɑ̃ʒ dy pɛ̃",
+"voix": "siwis"
+},
+"in-13": {
+"fr": "Mon cousin vient lundi matin.",
+"ipa": "mɔ̃ kuzɛ̃ vjɛ̃ lœ̃di matɛ̃",
+"voix": "siwis"
+},
+"nasale-n-01": {
+"fr": "bon, bonne",
+"ipa": "bɔ̃ bɔn",
+"voix": "siwis"
+},
+"nasale-n-02": {
+"fr": "an, âne",
+"ipa": "ɑ̃ an",
+"voix": "siwis"
+},
+"nasale-n-03": {
+"fr": "plein, pleine",
+"ipa": "plɛ̃ plɛn",
+"voix": "siwis"
+},
+"nasale-n-04": {
+"fr": "cousin, cousine",
+"ipa": "kuzɛ̃ kuzin",
+"voix": "siwis"
+},
+"nasale-n-05": {
+"fr": "un, une",
+"ipa": "œ̃ yn",
+"voix": "siwis"
+},
+"nasale-n-06": {
+"fr": "il vient, ils viennent",
+"ipa": "il vjɛ̃ il vjɛn",
+"voix": "siwis"
+},
+"nasale-n-07": {
+"fr": "américain, américaine",
+"ipa": "ameʁikɛ̃ ameʁikɛn",
+"voix": "siwis"
+},
+"nasale-n-08": {
+"fr": "Mon cousin est américain, ma cousine est italienne.",
+"ipa": "mɔ̃ kuzɛ̃ ɛt ameʁikɛ̃ ma kuzin ɛt italjɛn",
+"voix": "siwis"
+},
+"nasale-n-09": {
+"fr": "C’est une bonne année pour le vin.",
+"ipa": "sɛt yn bɔn ane puʁ lə vɛ̃",
+"voix": "siwis"
+},
+"semi-01": {
+"fr": "fille",
+"ipa": "fij",
+"voix": "siwis"
+},
+"semi-02": {
+"fr": "travail",
+"ipa": "tʁavaj",
+"voix": "siwis"
+},
+"semi-03": {
+"fr": "pied",
+"ipa": "pje",
+"voix": "siwis"
+},
+"semi-04": {
+"fr": "huit",
+"ipa": "ɥit",
+"voix": "siwis"
+},
+"semi-05": {
+"fr": "nuit",
+"ipa": "nɥi",
+"voix": "siwis"
+},
+"semi-06": {
+"fr": "cuisine",
+"ipa": "kɥizin",
+"voix": "siwis"
+},
+"semi-07": {
+"fr": "oui",
+"ipa": "wi",
+"voix": "siwis"
+},
+"semi-08": {
+"fr": "moi",
+"ipa": "mwa",
+"voix": "siwis"
+},
+"semi-09": {
+"fr": "trois",
+"ipa": "tʁwa",
+"voix": "siwis"
+},
+"semi-10": {
+"fr": "loin",
+"ipa": "lwɛ̃",
+"voix": "siwis"
+},
+"semi-11": {
+"fr": "lui, Louis",
+"ipa": "lɥi lwi",
+"voix": "siwis"
+},
+"semi-12": {
+"fr": "huit, oui",
+"ipa": "ɥit wi",
+"voix": "siwis"
+},
+"semi-13": {
+"fr": "Je suis dans la cuisine depuis huit heures.",
+"ipa": "ʒə sɥi dɑ̃ la kɥizin dəpɥi ɥit œʁ",
+"voix": "siwis"
+},
+"semi-14": {
+"fr": "Louis lui a dit oui.",
+"ipa": "lwi lɥi a di wi",
+"voix": "siwis"
+},
+"semi-15": {
+"fr": "La fille travaille au soleil.",
+"ipa": "la fij tʁavaj o sɔlɛj",
+"voix": "siwis"
+},
+"r-01": {
+"fr": "mer",
+"ipa": "mɛʁ",
+"voix": "siwis"
+},
+"r-02": {
+"fr": "soir",
+"ipa": "swaʁ",
+"voix": "siwis"
+},
+"r-03": {
+"fr": "jour",
+"ipa": "ʒuʁ",
+"voix": "siwis"
+},
+"r-04": {
+"fr": "Paris",
+"ipa": "paʁi",
+"voix": "siwis"
+},
+"r-05": {
+"fr": "merci",
+"ipa": "mɛʁsi",
+"voix": "siwis"
+},
+"r-06": {
+"fr": "heureux",
+"ipa": "øʁø",
+"voix": "siwis"
+},
+"r-07": {
+"fr": "rat",
+"ipa": "ʁa",
+"voix": "siwis"
+},
+"r-08": {
+"fr": "riz",
+"ipa": "ʁi",
+"voix": "siwis"
+},
+"r-09": {
+"fr": "rouge",
+"ipa": "ʁuʒ",
+"voix": "siwis"
+},
+"r-10": {
+"fr": "trois",
+"ipa": "tʁwa",
+"voix": "siwis"
+},
+"r-11": {
+"fr": "grand",
+"ipa": "ɡʁɑ̃",
+"voix": "siwis"
+},
+"r-12": {
+"fr": "prendre",
+"ipa": "pʁɑ̃dʁ",
+"voix": "siwis"
+},
+"r-13": {
+"fr": "quatre",
+"ipa": "katʁ",
+"voix": "siwis"
+},
+"r-14": {
+"fr": "Robert regarde la rivière.",
+"ipa": "ʁɔbɛʁ ʁəɡaʁd la ʁivjɛʁ",
+"voix": "siwis"
+},
+"r-15": {
+"fr": "Merci pour votre réponse rapide.",
+"ipa": "mɛʁsi puʁ vɔtʁ ʁepɔ̃s ʁapid",
+"voix": "siwis"
+},
+"r-16": {
+"fr": "Trois gros rats gris.",
+"ipa": "tʁwa ɡʁo ʁa ɡʁi",
+"voix": "siwis"
+},
+"r-l-01": {
+"fr": "lit, riz",
+"ipa": "li ʁi",
+"voix": "siwis"
+},
+"r-l-02": {
+"fr": "long, rond",
+"ipa": "lɔ̃ ʁɔ̃",
+"voix": "siwis"
+},
+"r-l-03": {
+"fr": "lire, rire",
+"ipa": "liʁ ʁiʁ",
+"voix": "siwis"
+},
+"r-l-04": {
+"fr": "loup, roue",
+"ipa": "lu ʁu",
+"voix": "siwis"
+},
+"r-l-05": {
+"fr": "bal, bar",
+"ipa": "bal baʁ",
+"voix": "siwis"
+},
+"r-l-06": {
+"fr": "col, corps",
+"ipa": "kɔl kɔʁ",
+"voix": "siwis"
+},
+"r-l-07": {
+"fr": "glace, grâce",
+"ipa": "ɡlas ɡʁas",
+"voix": "siwis"
+},
+"r-l-08": {
+"fr": "classe, crasse",
+"ipa": "klas kʁas",
+"voix": "siwis"
+},
+"r-l-09": {
+"fr": "Le riz est sur le lit.",
+"ipa": "lə ʁi ɛ syʁ lə li",
+"voix": "siwis"
+},
+"r-l-10": {
+"fr": "La reine lit la lettre lentement.",
+"ipa": "la ʁɛn li la lɛtʁ lɑ̃tmɑ̃",
+"voix": "siwis"
+},
+"r-l-11": {
+"fr": "Laure a lu le livre de Robert.",
+"ipa": "lɔʁ a ly lə livʁ də ʁɔbɛʁ",
+"voix": "siwis"
+},
+"b-v-f-01": {
+"fr": "vous",
+"ipa": "vu",
+"voix": "siwis"
+},
+"b-v-f-02": {
+"fr": "vert",
+"ipa": "vɛʁ",
+"voix": "siwis"
+},
+"b-v-f-03": {
+"fr": "avec",
+"ipa": "avɛk",
+"voix": "siwis"
+},
+"b-v-f-04": {
+"fr": "rêve",
+"ipa": "ʁɛv",
+"voix": "siwis"
+},
+"b-v-f-05": {
+"fr": "le feu",
+"ipa": "lə fø",
+"voix": "siwis"
+},
+"b-v-f-06": {
+"fr": "fou",
+"ipa": "fu",
+"voix": "siwis"
+},
+"b-v-f-07": {
+"fr": "bain, vin",
+"ipa": "bɛ̃ vɛ̃",
+"voix": "siwis"
+},
+"b-v-f-08": {
+"fr": "boire, voir",
+"ipa": "bwaʁ vwaʁ",
+"voix": "siwis"
+},
+"b-v-f-09": {
+"fr": "beau, veau",
+"ipa": "bo vo",
+"voix": "siwis"
+},
+"b-v-f-10": {
+"fr": "bu, vu",
+"ipa": "by vy",
+"voix": "siwis"
+},
+"b-v-f-11": {
+"fr": "habit, avis",
+"ipa": "abi avi",
+"voix": "siwis"
+},
+"b-v-f-12": {
+"fr": "Vous voulez boire un verre de vin ?",
+"ipa": "vu vule bwaʁ œ̃ vɛʁ də vɛ̃",
+"voix": "siwis"
+},
+"b-v-f-13": {
+"fr": "Valérie va venir avec un bon livre.",
+"ipa": "valeʁi va vəniʁ avɛk œ̃ bɔ̃ livʁ",
+"voix": "siwis"
+},
+"b-v-f-14": {
+"fr": "Le feu fait fuir la foule.",
+"ipa": "lə fø fɛ fɥiʁ la ful",
+"voix": "siwis"
+},
+"s-ch-01": {
+"fr": "chat",
+"ipa": "ʃa",
+"voix": "siwis"
+},
+"s-ch-02": {
+"fr": "riche",
+"ipa": "ʁiʃ",
+"voix": "siwis"
+},
+"s-ch-03": {
+"fr": "je",
+"ipa": "ʒə",
+"voix": "siwis"
+},
+"s-ch-04": {
+"fr": "jour",
+"ipa": "ʒuʁ",
+"voix": "siwis"
+},
+"s-ch-05": {
+"fr": "Japon",
+"ipa": "ʒapɔ̃",
+"voix": "siwis"
+},
+"s-ch-06": {
+"fr": "manger",
+"ipa": "mɑ̃ʒe",
+"voix": "siwis"
+},
+"s-ch-07": {
+"fr": "zéro",
+"ipa": "zeʁo",
+"voix": "siwis"
+},
+"s-ch-08": {
+"fr": "sans, chant",
+"ipa": "sɑ̃ ʃɑ̃",
+"voix": "siwis"
+},
+"s-ch-09": {
+"fr": "casser, cacher",
+"ipa": "kase kaʃe",
+"voix": "siwis"
+},
+"s-ch-10": {
+"fr": "poisson, poison",
+"ipa": "pwasɔ̃ pwazɔ̃",
+"voix": "siwis"
+},
+"s-ch-11": {
+"fr": "douce, douze",
+"ipa": "dus duz",
+"voix": "siwis"
+},
+"s-ch-12": {
+"fr": "ils sont, ils ont",
+"ipa": "il sɔ̃ ilz ɔ̃",
+"voix": "siwis"
+},
+"s-ch-13": {
+"fr": "les œufs, les jeux",
+"ipa": "lez ø le ʒø",
+"voix": "siwis"
+},
+"s-ch-14": {
+"fr": "Je suis japonaise.",
+"ipa": "ʒə sɥi ʒapɔnɛz",
+"voix": "siwis"
+},
+"s-ch-15": {
+"fr": "Je suis japonais.",
+"ipa": "ʒə sɥi ʒapɔnɛ",
+"voix": "siwis"
+},
+"s-ch-16": {
+"fr": "Les chaussettes de l’archiduchesse sont-elles sèches ?",
+"ipa": "le ʃosɛt də laʁʃidyʃɛs sɔ̃t ɛl sɛʃ",
+"voix": "siwis"
+},
+"ti-tu-01": {
+"fr": "petit",
+"ipa": "pəti",
+"voix": "siwis"
+},
+"ti-tu-02": {
+"fr": "partir",
+"ipa": "paʁtiʁ",
+"voix": "siwis"
+},
+"ti-tu-03": {
+"fr": "tu",
+"ipa": "ty",
+"voix": "siwis"
+},
+"ti-tu-04": {
+"fr": "étude",
+"ipa": "etyd",
+"voix": "siwis"
+},
+"ti-tu-05": {
+"fr": "dix",
+"ipa": "dis",
+"voix": "siwis"
+},
+"ti-tu-06": {
+"fr": "dimanche",
+"ipa": "dimɑ̃ʃ",
+"voix": "siwis"
+},
+"ti-tu-07": {
+"fr": "du",
+"ipa": "dy",
+"voix": "siwis"
+},
+"ti-tu-08": {
+"fr": "six",
+"ipa": "sis",
+"voix": "siwis"
+},
+"ti-tu-09": {
+"fr": "ici",
+"ipa": "isi",
+"voix": "siwis"
+},
+"ti-tu-10": {
+"fr": "musique",
+"ipa": "myzik",
+"voix": "siwis"
+},
+"ti-tu-11": {
+"fr": "visite",
+"ipa": "vizit",
+"voix": "siwis"
+},
+"ti-tu-12": {
+"fr": "Tu dis que tu étudies le dimanche ?",
+"ipa": "ty di kə ty etydi lə dimɑ̃ʃ",
+"voix": "siwis"
+},
+"ti-tu-13": {
+"fr": "Le petit tigre dîne à midi dix.",
+"ipa": "lə pəti tiɡʁ din a midi dis",
+"voix": "siwis"
+},
+"ti-tu-14": {
+"fr": "Six musiciens visitent la ville.",
+"ipa": "si myzisjɛ̃ vizit la vil",
+"voix": "siwis"
+},
+"groupes-01": {
+"fr": "avec",
+"ipa": "avɛk",
+"voix": "siwis"
+},
+"groupes-02": {
+"fr": "sac",
+"ipa": "sak",
+"voix": "siwis"
+},
+"groupes-03": {
+"fr": "robe",
+"ipa": "ʁɔb",
+"voix": "siwis"
+},
+"groupes-04": {
+"fr": "table",
+"ipa": "tabl",
+"voix": "siwis"
+},
+"groupes-05": {
+"fr": "livre",
+"ipa": "livʁ",
+"voix": "siwis"
+},
+"groupes-06": {
+"fr": "arbre",
+"ipa": "aʁbʁ",
+"voix": "siwis"
+},
+"groupes-07": {
+"fr": "sport",
+"ipa": "spɔʁ",
+"voix": "siwis"
+},
+"groupes-08": {
+"fr": "strict",
+"ipa": "stʁikt",
+"voix": "siwis"
+},
+"groupes-09": {
+"fr": "exemple",
+"ipa": "ɛɡzɑ̃pl",
+"voix": "siwis"
+},
+"groupes-10": {
+"fr": "splendide",
+"ipa": "splɑ̃did",
+"voix": "siwis"
+},
+"groupes-11": {
+"fr": "psychologie",
+"ipa": "psikɔlɔʒi",
+"voix": "siwis"
+},
+"groupes-12": {
+"fr": "Quatre arbres près de la table.",
+"ipa": "katʁ aʁbʁ pʁɛ də la tabl",
+"voix": "siwis"
+},
+"groupes-13": {
+"fr": "Le spectacle est splendide.",
+"ipa": "lə spɛktakl ɛ splɑ̃did",
+"voix": "siwis"
+},
+"groupes-14": {
+"fr": "Un exemple simple et strict.",
+"ipa": "œ̃n ɛɡzɑ̃pl sɛ̃pl e stʁikt",
+"voix": "siwis"
+},
+"liaison-01": {
+"fr": "les amis",
+"ipa": "lez ami",
+"voix": "siwis"
+},
+"liaison-02": {
+"fr": "un ami",
+"ipa": "œ̃n ami",
+"voix": "siwis"
+},
+"liaison-03": {
+"fr": "vous avez",
+"ipa": "vuz ave",
+"voix": "siwis"
+},
+"liaison-04": {
+"fr": "ils ont",
+"ipa": "ilz ɔ̃",
+"voix": "siwis"
+},
+"liaison-05": {
+"fr": "deux heures",
+"ipa": "døz œʁ",
+"voix": "siwis"
+},
+"liaison-06": {
+"fr": "petit ami",
+"ipa": "pətit ami",
+"voix": "siwis"
+},
+"liaison-07": {
+"fr": "elle arrive",
+"ipa": "ɛl aʁiv",
+"voix": "siwis"
+},
+"liaison-08": {
+"fr": "avec elle",
+"ipa": "avɛk ɛl",
+"voix": "siwis"
+},
+"liaison-09": {
+"fr": "une école",
+"ipa": "yn ekɔl",
+"voix": "siwis"
+},
+"liaison-10": {
+"fr": "Il habite à Paris.",
+"ipa": "il abit a paʁi",
+"voix": "siwis"
+},
+"liaison-11": {
+"fr": "Les enfants ont un ami américain.",
+"ipa": "lez ɑ̃fɑ̃ ɔ̃ œ̃n ami ameʁikɛ̃",
+"voix": "siwis"
+},
+"liaison-12": {
+"fr": "Elle arrive à huit heures avec un ami.",
+"ipa": "ɛl aʁiv a ɥit œʁ avɛk œ̃n ami",
+"voix": "siwis"
+},
+"phrases-01": {
+"fr": "Je voudrais un café, s’il vous plaît.",
+"ipa": "ʒə vudʁɛ œ̃ kafe sil vu plɛ",
+"voix": "siwis"
+},
+"phrases-02": {
+"fr": "Excusez-moi, où est la gare ?",
+"ipa": "ɛkskyze mwa u ɛ la ɡaʁ",
+"voix": "siwis"
+},
+"phrases-03": {
+"fr": "Je ne comprends pas très bien.",
+"ipa": "ʒə nə kɔ̃pʁɑ̃ pa tʁɛ bjɛ̃",
+"voix": "siwis"
+},
+"phrases-04": {
+"fr": "Qu’est-ce que vous voulez dire ?",
+"ipa": "kɛs kə vu vule diʁ",
+"voix": "siwis"
+},
+"phrases-05": {
+"fr": "Il fait beau aujourd’hui.",
+"ipa": "il fɛ bo oʒuʁdɥi",
+"voix": "siwis"
+},
+"phrases-06": {
+"fr": "Un chasseur sachant chasser doit savoir chasser sans son chien.",
+"ipa": "œ̃ ʃasœʁ saʃɑ̃ ʃase dwa savwaʁ ʃase sɑ̃ sɔ̃ ʃjɛ̃",
+"voix": "siwis"
+},
+"phrases-07": {
+"fr": "La cigale, ayant chanté tout l’été",
+"ipa": "la siɡal ɛjɑ̃ ʃɑ̃te tu lete",
+"voix": "siwis"
+},
+"phrases-08": {
+"fr": "Maître corbeau, sur un arbre perché",
+"ipa": "mɛtʁ kɔʁbo syʁ œ̃n aʁbʁ pɛʁʃe",
+"voix": "siwis"
+},
+"phrases-09": {
+"fr": "Les sanglots longs des violons de l’automne",
+"ipa": "le sɑ̃ɡlo lɔ̃ de vjɔlɔ̃ də lotɔn",
+"voix": "siwis"
+}
+}

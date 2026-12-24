@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>Prononciation — 動作確認</title>
+</head>
+<body>
+<p>開発用の確認ページ。<code>?wav=ファイル名&amp;ipa=お手本</code> を付けて開くと、その音声をモデルにかけて結果を下に出す。</p>
+<pre id="out">…</pre>
+<script type="module">
+import { Recognizer } from '../js/recognizer.js';
+import { decodeWav, resample } from '../js/dsp.js';
+const out = document.getElementById('out');
+const log = (...a) => { out.textContent += '\n' + a.join(' '); };
+const q = new URLSearchParams(location.search);
+const rec = new Recognizer();
+rec.onState = (s, m) => { if (s !== 'loading' || m.stage) log('[' + s + ']', JSON.stringify(m)); };
+window.bench = async (wav, ipa) => {
+  const buf = await (await fetch(wav)).arrayBuffer();
+  const d = decodeWav(buf);
+  const x = resample(d.samples, d.rate, 16000);
+  const t0 = performance.now();
+  const r = ipa ? await rec.assess(x, ipa) : await rec.transcribe(x);
+  const res = { sec: +(x.length / 16000).toFixed(2), inferMs: r.ms, totalMs: Math.round(performance.now() - t0), heard: r.heard, score: r.score,
+    marks: r.phones && r.phones.map((p) => p.verdict === 'ok' ? p.disp : '[' + p.disp + '→' + (p.heard ?? '∅') + ']').join('') };
+  log(JSON.stringify(res));
+  return res;
+};
+window.rec = rec;
+log('crossOriginIsolated =', self.crossOriginIsolated);
+const t0 = performance.now();
+await rec.load();
+log('読み込み', Math.round(performance.now() - t0), 'ms');
+if (q.get('wav')) await window.bench(q.get('wav'), q.get('ipa'));
+log('done');
+</script>
+</body>
+</html>

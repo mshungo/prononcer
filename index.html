@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<title>Prononciation — フランス語の発音矯正</title>
+<link rel="stylesheet" href="style.css?v=2">
+<script type="module" src="js/app.js?v=2"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 lang="fr"><a href="#/">Prononciation</a></h1>
+    <p id="model" class="model" hidden></p>
+  </header>
+  <div class="cols">
+    <main id="app"></main>
+
+    <!-- 鏡（カメラ）。画面を描き直しても映像が途切れないよう、ここだけは最初から置いておく -->
+    <aside id="mirror" class="mirror">
+      <h2>鏡</h2>
+      <div class="glass" hidden><video id="cam" playsinline muted></video></div>
+      <p id="camNote" class="note">カメラを使うと、唇の形と口の開きを測って目標と比べます。映像はこの端末の中だけで処理し、どこにも送りません。</p>
+      <div id="meters" class="meters" hidden>
+        <p id="goal" class="goal"></p>
+        <div id="goalChips" class="chips"></div>
+        <div class="meter">
+          <div class="ends"><span>すぼめる</span><b>唇</b><span>横に引く</span></div>
+          <div class="track"><i class="zone" id="zoneLips"></i><i class="mark" id="markLips"></i></div>
+        </div>
+        <div class="meter">
+          <div class="ends"><span>閉じる</span><b>開き</b><span>大きく開ける</span></div>
+          <div class="track"><i class="zone" id="zoneOpen"></i><i class="mark" id="markOpen"></i></div>
+        </div>
+        <p id="face" class="note"></p>
+      </div>
+      <div id="calib" class="calib" hidden>
+        <p class="step" id="calibStep"></p>
+        <p id="calibText"></p>
+        <div class="row"><button class="go" id="calibGo">この形で登録する</button><button class="btn" id="calibCancel">やめる</button></div>
+        <p id="calibNote" class="note"></p>
+      </div>
+      <div class="row" id="camButtons">
+        <button class="btn" id="camToggle">カメラを使う</button>
+        <button class="btn" id="calibStart" hidden>口の形を登録する</button>
+      </div>
+    </aside>
+  </div>
+  <footer class="foot">
+    <p>声も映像も、この端末の中だけで処理します。音の判定には、音素認識モデル phonemizer-wav2vec2-ctc-french（Bofeng Huang）か wav2vec2-french-phonemizer（Cnam-LMSSC）を使います（どちらも MIT ライセンス）。お手本は Piper の合成音声（声は SIWIS、CC BY 4.0）で、口の計測には MediaPipe Face Landmarker を使っています。</p>
+  </footer>
+</div>
+<!-- Prononciation：フランス語の発音を、音（音素認識モデル）と口の形（カメラ）の両方から判定する。
+     しくみは js/core.js（判定）・js/worker.js（モデル）・js/mouth.js（カメラ）・js/app.js（画面）、練習の中身は js/data.js。
+     js や style.css を変えたら、上の ?v= の数字を上げる（ブラウザに古いファイルを使わせないため）。 -->
+</body>
+</html>
