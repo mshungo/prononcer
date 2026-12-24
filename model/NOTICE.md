@@ -17,3 +17,13 @@
 - ライセンス：MIT
 - つなげた大きさ：122,011,040 バイト（44,000,000 バイトごとに3分割）
 - SHA-256：`5454904dbb8810849a3bbb47be8dea5d75d24bbb096540199d18d10117d24a3b`
+
+## MIT ライセンスの文面
+
+元のリポジトリにはライセンスの種類（MIT）だけが書かれていて、文面のファイルはありません。以下は MIT ライセンスの標準の文面で、著作権者は精密が Bofeng Huang、軽量が Malo Olivier, Julien Hauret, Éric Bavu（Cnam / LMSSC）です。
+
+> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+>
+> The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
